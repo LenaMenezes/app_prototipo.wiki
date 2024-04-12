@@ -36,7 +36,13 @@ O aplicativo também oferecerá uma funcionalidade vinculada aos dados da conta 
 
 ![image](https://github.com/LenaMenezes/Prototipo_app/assets/127405481/36dc89be-bc38-4557-ad28-26d0d1df99ae)
 ***
+## Tela de Configuração de Usuario
+Nesta tela terá treis botões: uma de mudar de tema de claro para escuro e vise versa, um de mudar de idioma do aplicativo para uma diferente e uma que irá para a tela Sobre Nós.
+![abcdefg (1)](https://github.com/LenaMenezes/app_prototipo/assets/128055760/46720c5f-927b-403e-b94c-7b679014f9b7)
+
+***
 ## Mapa de Navegação
+![Tela de Login (1)](https://github.com/LenaMenezes/app_prototipo/assets/128055760/71c3e5f3-762d-4c76-b9ef-3a809d71b82b)
 
 ***
 Esse é o escopo inicial do nosso aplicativo. No decorrer do tempo, podem ocorrer alterações no design ou até mesmo na implementação de novas funcionalidades. 
