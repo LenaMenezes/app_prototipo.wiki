@@ -26,8 +26,7 @@ Nessa tela, haverá dois botões: um para comprar o ingresso do evento e outro p
 ## Tela Inicial "Icones" 
 
 Além disso, na tela inicial, haverá dois ícones de navegação: uma "casa", que leva de volta à tela inicial, e uma "estrela", que leva aos favoritos. O usuário pode acessar a tela de favoritos para visualizar ou remover os eventos favoritados.
-![5](https://github.com/LenaMenezes/app_prototipo/assets/128055760/c8169b2a-5f0b-4281-bda6-554811805675)
-
+![WhatsApp Image 2024-04-11 at 16 42 00](https://github.com/LenaMenezes/app_prototipo/assets/127405481/0d5e339c-fc30-4b72-8720-7d1300a6290f)
 
 ***
 ## Tela de Configuração de Usuario 
