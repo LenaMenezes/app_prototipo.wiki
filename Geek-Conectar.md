@@ -2,6 +2,7 @@
 ## Tela de Login
 
 Nosso aplicativo inicia com uma tela de login. Se o usuário já estiver cadastrado, ele pode fazer o login e será direcionado para a tela inicial. 
+
 ![image](https://github.com/LenaMenezes/app_prototipo/assets/127405481/add84ee4-8f22-46e9-83fc-cc99b825e700)
 
 ### Tela estática
@@ -9,6 +10,7 @@ Nosso aplicativo inicia com uma tela de login. Se o usuário já estiver cadastr
 ## Tela de Cadastro
 
 Se não estiver cadastrado, haverá uma mensagem abaixo do botão de login que diz "Cadastre-se". Ao clicar nesse botão, o usuário será redirecionado para a tela de cadastro, onde deverá fornecer seu nome, e-mail e senha. Após inserir essas informações, ele será registrado no sistema e redirecionado para a tela inicial do aplicativo.
+
 ![image](https://github.com/LenaMenezes/app_prototipo/assets/127405481/ef75bbf7-fc94-4cf3-a7d5-f444ab6ed402)
 
 ### Tela estática
@@ -17,6 +19,7 @@ Se não estiver cadastrado, haverá uma mensagem abaixo do botão de login que d
 ## Tela Inicial
 
 Na tela inicial, o usuário encontrará várias imagens divididas igualmente, cada uma correspondendo a eventos de games e animes que estão acontecendo em São Paulo. Ao clicar em uma dessas imagens, o usuário será direcionado para uma tela com os detalhes do evento, incluindo uma foto, nome, endereço e descrição.
+
 ![image](https://github.com/LenaMenezes/app_prototipo/assets/127405481/385a2f41-3232-442f-985b-0561b14365a3)
 
 ### Tela estática
@@ -55,6 +58,7 @@ Além disso, na tela inicial, haverá dois ícones de navegação: uma "casa", q
 ## Tela de Configuração de Usuario 
 
 O aplicativo também oferecerá uma funcionalidade vinculada aos dados da conta do usuário. Ao clicar no ícone de usuário no canto superior esquerdo da tela, ele será direcionado para a tela de configurações de usuário, onde poderá alterar seu nome, e-mail, senha e gerenciar seus favoritos.
+
 ![image](https://github.com/LenaMenezes/app_prototipo/assets/127405481/a822cd31-d5cf-484b-9f52-29547691f1ed)
 
 ### Tela estática
@@ -68,6 +72,7 @@ Nesta tela terá três botões: uma de mudar de tema de claro para escuro e vise
 ### Tela estática
 ***
 ## Mapa de Navegação
+
 ![WhatsApp Image 2024-04-11 at 19 53 21](https://github.com/LenaMenezes/app_prototipo/assets/127405481/30d864e8-c3fe-48b6-85a6-a473999b0e8a)
 
 ***
