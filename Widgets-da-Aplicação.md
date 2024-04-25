@@ -13,10 +13,7 @@
 
 ## Tela de Cadastro
 1. Segue basicamente a mesma estrutura da tela de login, apenas duas coisas são adicionadas: primeiro, um novo TextField que receberá o nome do usuário; segundo, no TextButton, a ação, em vez de ser push, é utilizada a ação pop, que redireciona para a tela anterior.
-## Tela de Favoritos 
-## Tela de Configurações de Usuario 
 
----
 ## Tela Inicial e Tela de Detalhes
 A tela inicial é definida pela classe TelaInicial, que é um widget StatelessWidget. Ela utiliza o widget MaterialApp para configurar a aplicação e define a tela inicial como a Bottombar, que é a barra inferior de navegação.
 
@@ -34,3 +31,6 @@ A classe Inicial é um StatefulWidget que exibe todos os eventos disponíveis pa
 
 Widget de Favoritos:
 A classe Favoritos é um StatelessWidget que exibe uma lista de eventos marcados como favoritos pelo usuário. Atualmente, exibe apenas o texto "Favoritos", mas pode ser expandida para exibir uma lista dinâmica de eventos favoritos.(sera modificada em breve)
+
+## Tela de Favoritos 
+## Tela de Configurações de Usuario 
