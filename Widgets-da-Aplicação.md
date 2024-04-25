@@ -13,7 +13,24 @@
 
 ## Tela de Cadastro
 1. Segue basicamente a mesma estrutura da tela de login, apenas duas coisas são adicionadas: primeiro, um novo TextField que receberá o nome do usuário; segundo, no TextButton, a ação, em vez de ser push, é utilizada a ação pop, que redireciona para a tela anterior.
-## Tela Inicial
-## Tela de Detalhes
 ## Tela de Favoritos 
 ## Tela de Configurações de Usuario 
+
+---
+## Tela Inicial e Tela de Detalhes
+A tela inicial é definida pela classe TelaInicial, que é um widget StatelessWidget. Ela utiliza o widget MaterialApp para configurar a aplicação e define a tela inicial como a Bottombar, que é a barra inferior de navegação.
+
+barra Inferior de Navegação:
+A barra inferior de navegação é representada pela classe Bottombar, que é um widget StatefulWidget, ela utiliza o widget TabBar para exibir as abas de navegação, o TabBar contém duas abas representadas pelo widget Tab, uma para a página inicial e outra para os favoritos, cada aba é representada por um ícone correspondente.
+
+Gerenciamento das Abas:
+O gerenciamento das abas é feito pela classe BottomTabbarExampleState, que é o estado da Bottombar, ela utiliza o widget TabController para controlar as abas da barra de navegação, o TabController é inicializado com um comprimento de 2 (para as duas abas) e é sincronizado com as animações usando SingleTickerProviderStateMixin.
+
+Construção das Páginas:
+A construção das páginas é feita no método _buildTabPage, que recebe um índice como parâmetro e retorna o widget correspondente à página com base nesse índice, as páginas são construídas utilizando os widgets Inicial e Favoritos, que são as páginas inicial e de favoritos, respectivamente.
+
+Widget Inicial:
+A classe Inicial é um StatefulWidget que exibe todos os eventos disponíveis para o usuário em uma lista, cada evento é representado por uma imagem e seu nome, a construção da lista é feita no método _buildRowWithImages, que utiliza o widget GestureDetector para permitir que o usuário clique em um evento e seja redirecionado para os detalhes do evento.
+
+Widget de Favoritos:
+A classe Favoritos é um StatelessWidget que exibe uma lista de eventos marcados como favoritos pelo usuário. Atualmente, exibe apenas o texto "Favoritos", mas pode ser expandida para exibir uma lista dinâmica de eventos favoritos.(sera modificada em breve)
