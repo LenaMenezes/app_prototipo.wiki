@@ -10,6 +10,10 @@
 9. SizedBox: cria uma espaçamento entre os elementos.
 10. Ícone: exibe o ícone do material design.
 11. BoxDecoration: Defina a aparência do container com caixas decorativas, como cor de fundo e borda.
+12. Explicao da logica do botao:
+
+![image](https://github.com/LenaMenezes/app_prototipo/assets/127405481/5b6d8940-3997-4d73-82de-74c44eea47e7)
+
 
 ## Tela de Cadastro
 1. Segue basicamente a mesma estrutura da tela de login, apenas duas coisas são adicionadas: primeiro, um novo TextField que receberá o nome do usuário; segundo, no TextButton, a ação, em vez de ser push, é utilizada a ação pop, que redireciona para a tela anterior.
