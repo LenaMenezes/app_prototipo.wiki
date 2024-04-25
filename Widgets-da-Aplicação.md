@@ -32,5 +32,11 @@ A classe Inicial é um StatefulWidget que exibe todos os eventos disponíveis pa
 **Widget de Favoritos:**
 A classe Favoritos é um StatelessWidget que exibe uma lista de eventos marcados como favoritos pelo usuário. Atualmente, exibe apenas o texto "Favoritos", mas pode ser expandida para exibir uma lista dinâmica de eventos favoritos.(sera modificada em breve)
 
+**Referencias:**
+As referencias para a criacao dessa tela foi ultilizados: videos do you tube, um aplicativo chamado flutter catalog, a documentacao do flutter e varios foruns, a baixo tem os likes das referencias:
+* FLutter Docs: https://docs.flutter.dev/
+* Videos You Tube: "https://www.youtube.com/watch?v=lmArDnXxvtQ", "https://www.youtube.com/watch?v=AmsXazhGMQ0", "https://www.youtube.com/watch?v=tNwTpIt_SmM", "https://www.youtube.com/watch?v=Dh-cTQJgM-Q".
+* Aplicativo Flutter Catalog: "https://play.google.com/store/apps/details?id=io.github.x_wei.flutter_catalog&hl=en_US"  
+
 ## Tela de Favoritos 
 ## Tela de Configurações de Usuario 
